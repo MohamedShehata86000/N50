@@ -5,7 +5,7 @@ import time
 import uuid
 import requests
 import telebot
-
+print("workinnnnnnng")
 #### bot spam ###
 tok = "8128789997:AAGWggxuFWlQR5zTE97DAMrpavfWHo8nQ3w"
 ch_id = "7037898496"
